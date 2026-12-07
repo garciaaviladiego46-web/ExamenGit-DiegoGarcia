@@ -12,7 +12,7 @@ public class Tareas {
 	
 	public void MostrarTareas() {
 	if (completada=false) {
-		System.out.println("Estado: por hacer");
+		System.out.println("Estado: pendiente");
 	} else 
 		System.out.println("Tarea completada");
 	}
