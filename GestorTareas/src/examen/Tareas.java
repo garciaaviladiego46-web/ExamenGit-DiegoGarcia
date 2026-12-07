@@ -14,6 +14,9 @@ public class Tareas {
 		System.out.println("Tarea: "+ titulo);
 	}
 	
+	public void marcarTareas() {
+		completada= true;
+	}
 	
 	
 }
